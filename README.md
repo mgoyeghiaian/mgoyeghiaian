@@ -2,13 +2,17 @@
 
 <a href="https://www.mgoyeghiaian.com/"><img src="./assets/header.png" width="100%" alt="Mgo Yeghiaian - Software Engineer and Full Stack Developer"/></a>
 
-<br/><br/>
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mgoyeghiaian.com-C7A541?style=flat-square&labelColor=0A0A0F)](https://www.mgoyeghiaian.com/)
-[![3D Portfolio](https://img.shields.io/badge/3D_Portfolio-3d.mgoyeghiaian.com-EF0C0C?style=flat-square&labelColor=0A0A0F)](https://3d.mgoyeghiaian.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mgo--yeghiaian-C7A541?style=flat-square&logo=linkedin&logoColor=C7A541&labelColor=0A0A0F)](https://www.linkedin.com/in/mgo-yeghiaian/)
-[![Email](https://img.shields.io/badge/Email-info%40mgoyeghiaian.com-C7A541?style=flat-square&labelColor=0A0A0F)](mailto:info@mgoyeghiaian.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-C7A541?style=flat-square&logo=whatsapp&logoColor=C7A541&labelColor=0A0A0F)](https://wa.me/96181445347)
+[![Introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1500&color=D4AF37&center=true&vCenter=true&width=650&lines=I+build+digital+identity+through+code.;Web+%7C+Mobile+%7C+Desktop;Performance+%7C+Security+%7C+Scalability)](https://www.mgoyeghiaian.com/)
+
+**31+ Projects Worldwide**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=10121E)](https://www.mgoyeghiaian.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-D4AF37?style=for-the-badge&logo=linkedin&logoColor=10121E)](https://www.linkedin.com/in/mgo-yeghiaian/)
+[![Facebook](https://img.shields.io/badge/Facebook-D4AF37?style=for-the-badge&logo=facebook&logoColor=10121E)](https://www.facebook.com/MGO.96/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-D4AF37?style=for-the-badge&logo=whatsapp&logoColor=10121E)](https://wa.me/96181445347)
+[![Email](https://img.shields.io/badge/Email-D4AF37?style=for-the-badge&logo=gmail&logoColor=10121E)](mailto:info@mgoyeghiaian.com)
 
 </div>
 
