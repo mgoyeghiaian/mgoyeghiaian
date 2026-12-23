@@ -18,13 +18,22 @@
 
 <br/>
 
-## About
+## About Me
 
-Software engineer and full stack developer based in Beirut, Lebanon. I design and build websites, web platforms, mobile apps and Windows apps, from the first design to production, for clients in six countries.
+Full stack developer based in Beirut, Lebanon, focused on scalable, secure and performance-driven digital experiences. I develop modern websites, mobile apps and Windows applications, combining frontend engineering, backend architecture and thoughtful design, from the first design to production, for clients in six countries.
 
 Currently **Full Stack Developer at Transforat**. Previously **Technical Team Lead at Coderaas**, where I led the team building BIMCloud, the cloud POS and ERP platform for BimPOS.
 
-**31+ projects delivered** &nbsp;·&nbsp; **6 countries** &nbsp;·&nbsp; **Web, Mobile & Windows**
+```typescript
+const developer = {
+  name: "Mgo Yeghiaian",
+  role: "Software Engineer · Full Stack Developer",
+  location: "Beirut, Lebanon",
+  focus: ["Web", "Mobile", "Windows"],
+  principles: ["Performance", "Security", "Scalability"],
+  philosophy: "I build digital identity through code."
+};
+```
 
 <br/>
 
