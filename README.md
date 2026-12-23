@@ -81,17 +81,6 @@ const developer = {
 
 <br/>
 
-## GitHub
-
-<div align="center">
-
-<img height="160" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=mgoyeghiaian&show_icons=true&hide_rank=true&hide_border=true&bg_color=0A0A0F&title_color=C7A541&text_color=E5E7EB&icon_color=C7A541"/>
-<img height="160" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mgoyeghiaian&layout=compact&hide_border=true&bg_color=0A0A0F&title_color=C7A541&text_color=E5E7EB"/>
-
-</div>
-
-<br/>
-
 <div align="center">
 
 <sub><i>Code with purpose. Build with precision.</i></sub>
